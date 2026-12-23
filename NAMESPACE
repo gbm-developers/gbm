@@ -48,42 +48,46 @@ export(test.relative.influence)
 export(validate.gbm)
 import(lattice)
 importFrom(grDevices,rainbow)
-importFrom(graphics,abline)
-importFrom(graphics,axis)
-importFrom(graphics,barplot)
-importFrom(graphics,lines)
-importFrom(graphics,mtext)
-importFrom(graphics,par)
-importFrom(graphics,plot)
-importFrom(graphics,polygon)
-importFrom(graphics,rug)
-importFrom(graphics,segments)
-importFrom(graphics,title)
-importFrom(stats,approx)
-importFrom(stats,binomial)
-importFrom(stats,delete.response)
-importFrom(stats,gaussian)
-importFrom(stats,glm)
-importFrom(stats,loess)
-importFrom(stats,model.extract)
-importFrom(stats,model.frame)
-importFrom(stats,model.offset)
-importFrom(stats,model.response)
-importFrom(stats,model.weights)
-importFrom(stats,na.pass)
-importFrom(stats,poisson)
-importFrom(stats,predict)
-importFrom(stats,quantile)
-importFrom(stats,rbinom)
-importFrom(stats,reformulate)
-importFrom(stats,reorder)
-importFrom(stats,rexp)
-importFrom(stats,rnorm)
-importFrom(stats,runif)
-importFrom(stats,sd)
-importFrom(stats,supsmu)
-importFrom(stats,terms)
-importFrom(stats,var)
-importFrom(stats,weighted.mean)
+importFrom(graphics,
+  abline,
+  axis,
+  barplot,
+  lines,
+  mtext,
+  par,
+  plot,
+  polygon,
+  rug,
+  segments,
+  title
+)
+importFrom(stats,
+  approx,
+  binomial,
+  delete.response,
+  gaussian,
+  glm,
+  loess,
+  model.extract,
+  model.frame,
+  model.offset,
+  model.response,
+  model.weights,
+  na.pass,
+  poisson,
+  predict,
+  quantile,
+  rbinom,
+  reformulate,
+  reorder,
+  rexp,
+  rnorm,
+  runif,
+  sd,
+  supsmu,
+  terms,
+  var,
+  weighted.mean
+)
 importFrom(survival,Surv)
 useDynLib(gbm, .registration = TRUE)

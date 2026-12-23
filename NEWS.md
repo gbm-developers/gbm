@@ -1,3 +1,29 @@
+# gbm 2.3.1
+
+#### Bug fixes
+
+* Fixed `predict.gbm(single.tree = TRUE)` for multinomial models, which
+  returned incorrect predictions after the first boosting iteration and
+  could fail with an out-of-bounds tree index
+  ([Debian bug #805395](https://bugs.debian.org/805395)).
+
+# gbm 2.3.1
+
+#### Bug fixes
+
+* Fixed an uninitialized-memory read (flagged by CRAN's valgrind memory
+  checks) in `CNode`'s `cN` field (number of training observations in a
+  node). A tree's root node never had `cN` set explicitly; this was harmless
+  whenever the tree split at least once (the root is discarded as soon as it
+  splits), but on the rare tree that fails to find any improving split, the
+  root remains the sole terminal node and several distributions'
+  `FitBestConstant()`/`Adjust()` read its `cN` before anything had written to
+  it. Fixed in three places: the root node's `cN` is now set explicitly when
+  created (`src/tree.cpp`); `CNode`'s constructor now initializes `cN` (fixes
+  first use of any node); and the node factory's recycling pool now resets
+  `cN` on every reuse (`src/node_factory.cpp`), preventing a stale count from
+  a node's previous use from silently persisting into its next one.
+
 # gbm 2.3.0
 
 #### Bug fixes

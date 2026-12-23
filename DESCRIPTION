@@ -1,5 +1,5 @@
 Package: gbm
-Version: 2.3.0
+Version: 2.3.2
 Title: Generalized Boosted Regression Models
 Authors@R: c(
   person("Greg", "Ridgeway",
@@ -61,6 +61,6 @@ URL: https://gbm-developers.github.io/gbm/,
     https://github.com/gbm-developers/gbm
 BugReports: https://github.com/gbm-developers/gbm/issues
 Encoding: UTF-8
-RoxygenNote: 8.0.0
 VignetteBuilder: knitr
 Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1

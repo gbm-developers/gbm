@@ -416,7 +416,7 @@ SEXP gbm_pred
    for(iPredIteration=0; iPredIteration<LENGTH(rcTrees); iPredIteration++)
    {
       cTrees = INTEGER(rcTrees)[iPredIteration];
-      if(fSingleTree) iTree=cTrees-1;
+      if(fSingleTree) iTree=(cTrees-1)*cNumClasses;
       if(!fSingleTree && (iPredIteration>0))
       {
           // copy over from the last rcTrees
